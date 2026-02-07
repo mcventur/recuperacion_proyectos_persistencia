@@ -1,0 +1,20 @@
+# Listado de Notas - Exportación Legacy
+# Formato: Nome ; DNI ; Módulo ; Nota ; Convocatoria
+
+# Liñas válidas
+Xoan Perez ; 12345678Z ; IAW ; 8.5 ; ordinaria
+Maria Lopez , 87654321X ; sri ; 5.0 ; extra
+Ana Bouza ; 11111111H ; aso ; 9 ; -
+
+# Erros de Formato (DNI mal formado por Regex)
+Pedro Gil ; 12345A78Z ; IAW ; 4 ; ordinaria
+
+# Erros de Validación (Letra DNI incorrecta matematicamente)
+# O DNI 12345678 debería ser Z, aquí pon H
+Luis Miguez ; 12345678H ; SAD ; 6.5 ; ordinaria
+
+# Erro Nota (fóra de rango)
+Clara Diaz ; 99999999R ; IAW ; 11 ; extra
+
+# Liña sucia pero válida tras normalizar
+   lucia estevez   ; 22222222J ,   iaw   ; 7.2 ;

@@ -1,0 +1,11 @@
+# Ignorar arquivos de sistema e contornos
+__pycache__/
+.venv/
+
+# --- SOLUCIÓNS e ARTEFACTOS (Ocultas temporalmente) ---
+procesar_notas.py
+alumnos_json.py
+alumnos_sqlite.py
+bdd_alumnos.db
+informe_notas.txt
+
